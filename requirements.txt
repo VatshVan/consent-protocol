@@ -1,5 +1,5 @@
 # 🔐 Crypto + Signing
-cryptography==42.0.5
+cryptography==46.0.5
 pyjwt[crypto]==2.8.0
 
 # 🧪 Validation
@@ -18,4 +18,4 @@ argparse==1.4.0
 pytest==8.2.2
 
 # 📦 Optional OAuth / Apple ID agents
-requests==2.32.3
+requests==2.32.4
